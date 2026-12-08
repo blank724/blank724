@@ -28,8 +28,13 @@ I enjoy building practical projects, solving problems, and continuously improvin
 ## 🚀 Featured Projects
 
 ### 🔐 SecureFileVault
-A file management and security project focused on file encryption and secure storage.
+A file management and encryption application developed using Java, C++, and Python. Focused on password-protected file operations, encryption and decryption, file verification, and safer file-handling workflows.
 
+**Technologies:** Java | C++ | Python
+
+**Status:** Under Active Development
+
+*Source code is currently maintained in a private repository.*
 Status: In Progress
 
 ### 🎓 College Management System
