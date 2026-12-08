@@ -1,16 +1,52 @@
-## Hi there 👋
 
-<!--
-**blank724/blank724** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Aryan Sharma 👋
 
-Here are some ideas to get you started:
+### BCA Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a first-year Bachelor of Computer Applications (BCA) student passionate about programming, software development, and technology.
+
+I enjoy building practical projects, solving problems, and continuously improving my technical skills.
+
+## 👨‍💻 About Me
+
+- 🎓 Pursuing BCA at University Maharaja College, Jaipur
+- 💻 Interested in Java, C++, and Software Development
+- 🚀 Building practical software projects
+- 🌱 Continuously learning and exploring new technologies
+- 🎯 Open to internships, freelance projects, and career opportunities
+
+## 🛠️ Technical Skills
+
+- Java
+- C++
+- C Programming
+- Object-Oriented Programming (OOP)
+- Problem Solving
+
+## 🚀 Featured Projects
+
+### 🔐 SecureFileVault
+A file management and security project focused on file encryption and secure storage.
+
+Status: In Progress
+
+### 🎓 College Management System
+A C++ application focused on managing student and teacher records.
+
+## 📊 My Developer Journey
+
+- Strengthening programming fundamentals
+- Building real-world applications
+- Exploring software development practices
+- Improving problem-solving skills
+
+## 🤝 Connect With Me
+
+- GitHub: [blank724](https://github.com/blank724)
+- LinkedIn: [Aryan Sharma](https://www.linkedin.com/in/aryan-sharma-7409b2454/)
+
+---
+
+⭐ Thanks for visiting my profile!
